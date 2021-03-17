@@ -7,8 +7,8 @@
 
 ### Навигация:
 
-Документация по ошибкам
+[FAQ](https://github.com/Maxuss/XAI/wiki/F.A.Q.)
 
-F.A.Q.
+[Документация ошибок](https://github.com/Maxuss/XAI/wiki/Документация-ошибок)
 
-ID предметов
+[ID предметов](https://github.com/Maxuss/XAI/wiki/ID-предметов)
