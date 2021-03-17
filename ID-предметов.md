@@ -1,0 +1,23 @@
+# ID предметов
+
+## Они нужны для выдачи предметов
+
+### BONK_BAT 
+### NM_MEDALLION
+### COZY_COAT
+### STEEL_FALCHION
+### WATER_CAN
+### GOLDEN_BS
+### LIGHT_ARMOR
+### SMALL_PISTOL
+### BUTCHER_SWORD
+### BHAMMER
+### HEAVY_ARMER
+### POOPOO_FS
+### HEAVY_GUN
+### POISON_DARTS
+### MONKS_ROBE
+### ARMOR_ARMOR
+### ROCK_PILE
+
+Удачи :)
