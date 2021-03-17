@@ -1,1 +1,1 @@
-###** XAI developed by Maksim 'Maxuss' Petrov**
+XAI developed by Maksim 'Maxuss' Petrov (c)
